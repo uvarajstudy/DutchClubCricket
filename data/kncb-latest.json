@@ -1,11 +1,446 @@
 {
-  "sourceName":"KNCB / authorised competition data connector",
-  "lastUpdated":null,
-  "stale":true,
-  "status":"not-connected",
-  "competitions":[],
-  "clubs":[],
-  "matches":[],
-  "players":[],
-  "notes":"Empty starter snapshot. Populate only from an authorised official KNCB or PlayHQ feed. Do not invent competition, club, match or player data."
+  "sourceName": "KNCB official club directory and Match Centre indexed records",
+  "lastUpdated": "2026-12-21T00:00:00+01:00",
+  "stale": false,
+  "status": "partial-official-data",
+  "sourceUrls": [
+    "https://www.kncb.nl/en/clubs",
+    "https://matchcentre.kncb.nl/matches/",
+    "https://matchcentre.kncb.nl/statistics/bowling"
+  ],
+  "notes": "Club directory entries are transcribed from the official KNCB club finder. Competition names and the example completed matches/player statistics are from publicly indexed KNCB Match Centre records for 2026. Match and player arrays are samples, not a complete season feed. A scheduled authorised data connector is still required for complete and automatically refreshed fixtures, scorecards, standings and statistics.",
+  "competitions": [
+    {
+      "name": "Topklasse",
+      "season": "2026",
+      "category": "Men",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/?entity=134453&grade=73940&season=19"
+    },
+    {
+      "name": "Hoofdklasse Men",
+      "season": "2026",
+      "category": "Men",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/?entity=134453&grade=71375&season=21"
+    },
+    {
+      "name": "Vierde Klasse",
+      "season": "2026",
+      "category": "Men",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/?entity=134453&grade=73942&season=21"
+    },
+    {
+      "name": "Fairtree Men's Pro Series",
+      "season": "2026",
+      "category": "Men",
+      "sourceUrl": "https://matchcentre.kncb.nl/"
+    },
+    {
+      "name": "Inspire Women's Topklasse",
+      "season": "2026",
+      "category": "Women",
+      "sourceUrl": "https://matchcentre.kncb.nl/"
+    },
+    {
+      "name": "Inspire Women's T20 Topklasse",
+      "season": "2026",
+      "category": "Women T20",
+      "sourceUrl": "https://matchcentre.kncb.nl/"
+    },
+    {
+      "name": "U13",
+      "season": "2026",
+      "category": "Youth",
+      "sourceUrl": "https://matchcentre.kncb.nl/"
+    }
+  ],
+  "clubs": [
+    {
+      "name": "ACA",
+      "title": "ASML Cricket Association",
+      "location": "Anconalaan 3-5, Eindhoven",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "ACC",
+      "title": "Amsterdamsche Cricket Club",
+      "location": "Aanloop 3, Amstelveen",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Ajax",
+      "title": "Ajax Sportman Combinatie",
+      "location": "Sportpark Overveer, Abtspoelweg 21, Oegstgeest",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Arnhem CC",
+      "title": "Arnhem Cricket Club",
+      "location": "Sportpark Rijkerswoerd, De Pas 44, Arnhem",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Bijlmer CC",
+      "title": "Bijlmer Cricket Club",
+      "location": "Bijlmer Sportpark, Karspeldreef 501, Amsterdam Zuid-Oost",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Bloemendaal",
+      "title": "Bloemendaal Cricket Club",
+      "location": "Donkerelaan en Zomerzorg, Donkerelaan 14, Bloemendaal",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "CC Den Helder",
+      "title": "Cricket Club Den Helder",
+      "location": "Sportpark De Linie, Linieweg 23-B, Den Helder",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "CCG",
+      "title": "Cricket Club Groenendaal",
+      "location": "De Diepput, Van Hogenhoucklaan 37, Den Haag",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Concordia",
+      "title": "Delftse Sport Vereniging Concordia",
+      "location": "Sportpark Brasserskade, Brasserskade 236, Delft",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "De Kikkers",
+      "title": "De Kikkers Cricket Club",
+      "location": "Sportpark Eindenhout, Wagenweg 228, Haarlem",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Dosti United CC",
+      "title": "Dosti United Cricket Club",
+      "location": "Sportpark Drieburg, Drieburgpad 5, Amsterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Eindhoven CC",
+      "title": "Eindhoven Cricket Club",
+      "location": "Sportpark Dommeldal Zuid, Locatellistraat 3, Eindhoven",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Excelsior’20",
+      "title": "Excelsior’20 RKSV",
+      "location": "Sportpark Thurlede, Parkweg 415-417, Schiedam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Flamingo’s",
+      "title": "CTC De Flamingo’s",
+      "location": "Netherlands; no fixed training or match location",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Gelre CC",
+      "title": "Gelre Cricket Zutphen",
+      "location": "Sportpark Damlaan, Damlaan 1, Zutphen",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Groen & Wit",
+      "title": "Groen & Wit Amsterdam CC",
+      "location": "Bijlmer Sportpark, Karspeldreef 501, Amsterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Groen Geel",
+      "title": "Groen Geel Haagsche Country Club",
+      "location": "De Roggewoning, Buurtweg 122, Wassenaar",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "HBS",
+      "title": "HBS Craeyenhout",
+      "location": "Sportpark Craeyenhout, Daal en Bergselaan 1B, Den Haag",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "HCC",
+      "title": "Koninklijke Haagsche Cricket & Voetbal Vereniging",
+      "location": "De Diepput, Van Hogenhoucklaan 37, Den Haag",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Hengelo",
+      "title": "Hengelo Mixed Cricket Club",
+      "location": "Sportpark Slangenbeek, Torenlaan 58c, Hengelo",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Hercules",
+      "title": "USV Hercules",
+      "location": "Sportpark Voordorp, Voorveldselaan 2, Utrecht",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Hermes DVS",
+      "title": "Hermes DVS",
+      "location": "Sportpark Haga, Trimpad 12, Schiedam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Hilversum",
+      "title": "Hilversumsche Cricket Club",
+      "location": "Sportpark Loosdrecht, Het Jagerspaadje 26, Loosdrecht/Wijdemeren",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "HTCECA",
+      "title": "High Tech Campus Eindhoven Cricket Association",
+      "location": "High Tech Campus Eindhoven, Eindhoven",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "HV & CV Quick",
+      "title": "Haagse Voetbal & Cricket Vereniging Quick",
+      "location": "Sportpark Nieuw Hanenburg, De Savornin Lohmanlaan 215, Den Haag",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Kampong",
+      "title": "Kampong Cricket SV",
+      "location": "Sportpark Maarschalkerweerd, Mytylweg 17, Utrecht",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Maastricht CC",
+      "title": "Maastricht Cricket Club",
+      "location": "Sportpark West, Kaatsruwe, Maastricht",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "MICC",
+      "title": "Maastricht International Cricket Club",
+      "location": "Rondostraat, Maastricht",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "MOP",
+      "title": "MOP VMH&CC",
+      "location": "Sportpark Bergenshuizen, De Bus 2, Vught",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Olympia",
+      "title": "Goudse Cricket Club Olympia",
+      "location": "Groenhovenpark 3a, Gouda",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Phoenix CCG",
+      "title": "Phoenix Cricket Club Groningen",
+      "location": "Sportpark Kardinge, Koerspad 25, Groningen",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Qui Vive",
+      "title": "Qui Vive Cricket Club",
+      "location": "Sportpark De Eendracht, Bok de Korverweg 20, Amsterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Quick 1888",
+      "title": "Quick 1888",
+      "location": "Sportpark De Dennen, Dennenstraat 25, Nijmegen",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "RCC",
+      "title": "Rotterdam Cricket Club",
+      "location": "Zomercomplex, Zuiderparkweg 608, Rotterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Rood en Wit",
+      "title": "Haarlemsche Cricket Club Rood en Wit",
+      "location": "Sportpark Eindenhout, Wagenweg 240D, Haarlem",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Salland CC",
+      "title": "Salland Cricket Club",
+      "location": "’t Schootsveld, David Wijnveldtweg 4, Deventer",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "SGS",
+      "title": "Still Going Strong Cricket Club",
+      "location": "No fixed training location",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Sparta",
+      "title": "Sparta",
+      "location": "Sportpark Bermweg, Bermweg 141, Capelle aan den IJssel",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "SV Royal Punjab",
+      "title": "Sportvereniging Royal Punjab",
+      "location": "Sportpark Bolnes, Kievitsweg 153, Ridderkerk",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "UNITED CCE",
+      "title": "United Cricket Club Eindhoven",
+      "location": "Anconalaan 7, Eindhoven",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "VCC",
+      "title": "Voorburg Cricket Club",
+      "location": "Sportpark Westvliet, Groene Zoom 20, Den Haag",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "VOC",
+      "title": "Rotterdamse Cricket- en Voetbal Vereeniging VOC",
+      "location": "Schiebroekse Park, Hazelaarweg 7, Rotterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "VRA",
+      "title": "Volharding RAP Amstels",
+      "location": "Amsterdamse Bos, Nieuwe Kalfjeslaan 21B, Amstelveen",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "VVV",
+      "title": "Veni Vidi Vici",
+      "location": "Sportpark Oostzanerwerf, Oostzanerwerf 3, Amsterdam",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Wanderers",
+      "title": "Wanderers Cricket Club",
+      "location": "Amsteleindstraat (near 108A), Oss",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Zamigo’s",
+      "title": "TCC The Zamigo’s",
+      "location": "Wechelerveld 43, Nieuw-Vennep",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "ZHCC",
+      "title": "Zuid Hollandse Cricket Club",
+      "location": "Sportpark DWO, Heuvelweg 7, Zoetermeer",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    },
+    {
+      "name": "Zwolle CC",
+      "title": "Zwolle Cricket Club",
+      "location": "Sportpark De Verbinding, Sportlaan 4, Zwolle",
+      "sourceUrl": "https://www.kncb.nl/en/clubs"
+    }
+  ],
+  "matches": [
+    {
+      "date": "2026-04-25",
+      "competition": "Topklasse",
+      "homeTeam": "VCC",
+      "awayTeam": "HCC",
+      "homeScore": "232/6 (49.2)",
+      "awayScore": "230/9 (50)",
+      "status": "completed",
+      "result": "VCC won",
+      "venue": "Sportpark Westvliet",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/"
+    },
+    {
+      "date": "2026-04-25",
+      "competition": "Topklasse",
+      "homeTeam": "HBS",
+      "awayTeam": "Kampong",
+      "homeScore": "175 (47.2)",
+      "awayScore": "256 (48.3)",
+      "status": "completed",
+      "result": "Kampong won",
+      "venue": "Sportpark Craeyenhout",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/"
+    },
+    {
+      "date": "2026-04-25",
+      "competition": "Topklasse",
+      "homeTeam": "RCC",
+      "awayTeam": "VRA",
+      "homeScore": "338 (50)",
+      "awayScore": "310/9 (50)",
+      "status": "completed",
+      "result": "RCC won",
+      "venue": "Zomercomplex",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/"
+    },
+    {
+      "date": "2026-04-26",
+      "competition": "Topklasse",
+      "homeTeam": "VOC",
+      "awayTeam": "Hermes-DVS",
+      "homeScore": "192 (34.3)",
+      "awayScore": "328/5 (50)",
+      "status": "completed",
+      "result": "Hermes-DVS won",
+      "venue": "Schiebroekse Park",
+      "sourceUrl": "https://matchcentre.kncb.nl/matches/"
+    }
+  ],
+  "players": [
+    {
+      "name": "Jaynul Islam",
+      "team": "VCC",
+      "competition": "Topklasse",
+      "season": "2026",
+      "matches": 11,
+      "wickets": 28,
+      "bowlingAverage": "16.79",
+      "economy": "4.56",
+      "bestBowling": "5/28",
+      "sourceUrl": "https://matchcentre.kncb.nl/statistics/bowling"
+    },
+    {
+      "name": "Joshua Brown",
+      "team": "HCC",
+      "competition": "Topklasse",
+      "season": "2026",
+      "matches": 14,
+      "wickets": 25,
+      "bowlingAverage": "21.64",
+      "economy": "4.63",
+      "bestBowling": "5/36",
+      "sourceUrl": "https://matchcentre.kncb.nl/statistics/bowling"
+    },
+    {
+      "name": "Vikramjit Singh",
+      "team": "VRA",
+      "competition": "Topklasse",
+      "season": "2026",
+      "matches": 8,
+      "wickets": 23,
+      "bowlingAverage": "12.48",
+      "economy": "4.51",
+      "bestBowling": "6/52",
+      "sourceUrl": "https://matchcentre.kncb.nl/statistics/bowling"
+    },
+    {
+      "name": "Saqib Zulfiqar",
+      "team": "RCC",
+      "competition": "Topklasse",
+      "season": "2026",
+      "matches": 12,
+      "wickets": 20,
+      "bowlingAverage": "20.75",
+      "economy": "4.99",
+      "bestBowling": "5/50",
+      "sourceUrl": "https://matchcentre.kncb.nl/statistics/bowling"
+    }
+  ]
 }
