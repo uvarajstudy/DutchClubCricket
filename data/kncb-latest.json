@@ -1,0 +1,11 @@
+{
+  "sourceName":"KNCB / authorised competition data connector",
+  "lastUpdated":null,
+  "stale":true,
+  "status":"not-connected",
+  "competitions":[],
+  "clubs":[],
+  "matches":[],
+  "players":[],
+  "notes":"Empty starter snapshot. Populate only from an authorised official KNCB or PlayHQ feed. Do not invent competition, club, match or player data."
+}
