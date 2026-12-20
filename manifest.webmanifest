@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"Dutch Cricket Hub",
+  "short_name":"Dutch Cricket",
+  "description":"Fixtures, results, clubs, competitions and player information across Dutch cricket.",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "display_override":["standalone","minimal-ui"],
+  "orientation":"portrait-primary",
+  "background_color":"#f3f6f1",
+  "theme_color":"#102f27",
+  "categories":["sports"],
+  "icons":[
+    {"src":"./icons/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
