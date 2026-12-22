@@ -617,5 +617,49 @@
         }
       ]
     }
-  }
+  },
+  "dataSources": [
+    {
+      "name": "KNCB club directory",
+      "url": "https://kncb.nl/en/clubs",
+      "purpose": "Official club names and locations",
+      "priority": "primary"
+    },
+    {
+      "name": "KNCB Match Centre",
+      "url": "https://matchcentre.kncb.nl/matches/",
+      "purpose": "Domestic fixtures, results, scorecards and player statistics",
+      "priority": "primary"
+    },
+    {
+      "name": "KNCB / Cricket.nl men's squad announcement",
+      "url": "https://cricket.nl/news-dutch-mens-cricket-team-take-on-oman-and-uae-in-dubai",
+      "purpose": "Latest identified men's tour squad announcement, October 2026",
+      "priority": "primary"
+    },
+    {
+      "name": "KNCB / Cricket.nl women's squad announcement",
+      "url": "https://cricket.nl/news-womens-squad-announced-for-emerging-nations-trophy-in-november",
+      "purpose": "Latest identified women's tournament squad announcement, November 2026",
+      "priority": "primary"
+    },
+    {
+      "name": "ICC",
+      "url": "https://www.icc-cricket.com/",
+      "purpose": "International squads, rankings and international records",
+      "priority": "primary"
+    },
+    {
+      "name": "ESPNcricinfo",
+      "url": "https://www.espncricinfo.com/",
+      "purpose": "Secondary player profiles, career statistics and match histories",
+      "priority": "secondary"
+    },
+    {
+      "name": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Netherlands_national_cricket_team",
+      "purpose": "Historical context and biography leads; verify facts against primary sources",
+      "priority": "reference-only"
+    }
+  ]
 }
