@@ -1,14 +1,20 @@
 {
   "sourceName": "KNCB official club directory and Match Centre indexed records",
-  "lastUpdated": "2026-12-21T00:00:00+01:00",
+  "lastUpdated": "2026-12-22T01:00:00+01:00",
   "stale": false,
-  "status": "partial-official-data",
+  "status": "multi-source-partial",
   "sourceUrls": [
-    "https://www.kncb.nl/en/clubs",
+    "https://kncb.nl/en/clubs",
     "https://matchcentre.kncb.nl/matches/",
-    "https://matchcentre.kncb.nl/statistics/bowling"
+    "https://cricket.nl/dutch-men",
+    "https://cricket.nl/news-dutch-mens-cricket-team-take-on-oman-and-uae-in-dubai",
+    "https://cricket.nl/news-womens-squad-announced-for-emerging-nations-trophy-in-november",
+    "https://www.icc-cricket.com/",
+    "https://www.espncricinfo.com/",
+    "https://en.wikipedia.org/wiki/Netherlands_national_cricket_team",
+    "https://www.kncb.nl/en/news-playhq-and-the-royal-dutch-cricket-association-kncb-partner-to-modernise-competition-management-across-dutch-cricket"
   ],
-  "notes": "Club directory entries are transcribed from the official KNCB club finder. Competition names and the example completed matches/player statistics are from publicly indexed KNCB Match Centre records for 2026. Match and player arrays are samples, not a complete season feed. A scheduled authorised data connector is still required for complete and automatically refreshed fixtures, scorecards, standings and statistics.",
+  "notes": "Verified KNCB club directory snapshot (48 listed records; KNCB's partnership announcement states 50+ clubs nationally), selected 2026 domestic competition records, four sample completed Topklasse matches and four sample bowling records. National squads are the latest identified tournament squad announcements: Netherlands men CWCL2 Dubai squad (15 Oct 2026, 15 players) and Netherlands women Emerging Nations Trophy squad (2 Nov 2026, 14 players). These are event squads, not permanent current rosters. Match and player arrays remain samples, not complete feeds. KNCB Match Centre is JavaScript-rendered and its public page does not expose a directly retrievable complete dataset to a static browser fetch. Use an official data feed/PlayHQ integration for automated live scoring and season-wide records.",
   "competitions": [
     {
       "name": "Topklasse",
@@ -442,5 +448,174 @@
       "bestBowling": "5/50",
       "sourceUrl": "https://matchcentre.kncb.nl/statistics/bowling"
     }
-  ]
+  ],
+  "nationalTeams": {
+    "men": {
+      "name": "Netherlands Men",
+      "squadName": "ICC Cricket World Cup League 2 · Dubai tour squad",
+      "squadDate": "2026-10-15",
+      "captain": "Bas de Leede",
+      "wicketKeeper": "Scott Edwards",
+      "sourceName": "ICC / KNCB",
+      "sourceUrl": "https://www.icc-cricket.com/news/netherlands-name-squad-for-icc-cwc-league-2-games?appview=true",
+      "roster": [
+        {
+          "name": "Colin Ackermann",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Shariz Ahmad",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Noah Croes",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Cedric de Lange",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Bas de Leede",
+          "role": "Captain",
+          "club": ""
+        },
+        {
+          "name": "Daniel Doram",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Aryan Dutt",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Scott Edwards",
+          "role": "Wicketkeeper",
+          "club": ""
+        },
+        {
+          "name": "Fred Klaassen",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Kyle Klein",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Michael Levitt",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Zach Lion-Cachet",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Max O'Dowd",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Timm van der Gugten",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Paul van Meekeren",
+          "role": "",
+          "club": ""
+        }
+      ]
+    },
+    "women": {
+      "name": "Netherlands Women",
+      "squadName": "ICC Women's Emerging Nations Trophy · UAE squad",
+      "squadDate": "2026-11-02",
+      "captain": "Babette de Leede",
+      "viceCaptain": "Sterre Kalis",
+      "sourceName": "KNCB / Cricket.nl",
+      "sourceUrl": "https://cricket.nl/news-womens-squad-announced-for-emerging-nations-trophy-in-november",
+      "roster": [
+        {
+          "name": "Babette de Leede",
+          "role": "Captain · Wicketkeeper",
+          "club": ""
+        },
+        {
+          "name": "Carlijn van Koolwijk",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Caroline de Lange",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Frédérique Overdijk",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Hannah Landheer",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Heather Siegers",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Iris Zwilling",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Myrthe van den Raad",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Phebe Molkenboer",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Robine Rijke",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Rosalie Lawrence",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Sanya Khurana",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Silver Siegers",
+          "role": "",
+          "club": ""
+        },
+        {
+          "name": "Sterre Kalis",
+          "role": "Vice-captain",
+          "club": ""
+        }
+      ]
+    }
+  }
 }
